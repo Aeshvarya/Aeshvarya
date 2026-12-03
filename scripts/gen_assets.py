@@ -319,7 +319,7 @@ RECORD = [
     ("Backend lead", "PulseBoard",
      "Winter of Code, team of six. Email pipeline, Gemini extraction, OAuth, 2FA.", "JAN 2026"),
     ("33.5K subscribers", "Zack Vlogs",
-     "Videos for JEE aspirants. One short crossed 11 million views.", "YOUTUBE"),
+     "Videos for JEE aspirants. Scripted, shot and edited solo.", "YOUTUBE"),
     ("B.Tech, Chemical Engineering", "IIT Jodhpur",
      "Second year. Building everything else on the side.", "2025 — 29"),
 ]
